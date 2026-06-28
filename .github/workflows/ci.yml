@@ -38,4 +38,16 @@ jobs:
           NODE_ENV: test
           JWT_SECRET: testsecret
           MONGO_URI: mongodb://localhost:27017/test
+
+          # Dummy values for tests
+          OPENROUTER_API_KEY: test_openrouter_key
+
+          RAZORPAY_KEY_ID: test_key_id
+          RAZORPAY_KEY_SECRET: test_key_secret
+
+          REDIS_HOST: localhost
+          REDIS_PORT: 6379
+          REDIS_USERNAME: ""
+          REDIS_PASSWORD: ""
+
         run: npm test
